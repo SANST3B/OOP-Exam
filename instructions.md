@@ -1,40 +1,45 @@
-# شرح الكود - متجر إصلاح التكنولوجيا
+# Code Explanation - Technology Repair Shop
 
-## ما يفعله هذا الكود بشكل مبسط:
+## What This Code Does Simplified:
 
-هذا البرنامج محاكاة لمتجر إصلاح أجهزة تقنية (حواسيب وهواتف ذكية)
+This program is a simulation of a technology device repair shop (computers and smartphones)
 
-### الخطوات الرئيسية:
+### Main Steps:
 
-1. **الترحيب والإدخال**: 
-   - يرحب البرنامج بالعميل
-   - يطلب منه اختيار نوع الجهاز (كمبيوتر أو هاتف)
-   - يأخذ بيانات العميل (الاسم، ماركة الجهاز، الموديل)
+1. **Welcome and Input**: 
+   - The program welcomes the customer
+   - Asks them to choose a device type (computer or phone)
+   - Takes customer data (name, device brand, model)
 
-2. **الفئات (Classes)**:
-   - **RepairItem**: الفئة الأساسية التي تحتوي على المعلومات المشتركة لكل إصلاح
-     - الوقت المطلوب
-     - التكلفة
-     - بيانات العميل والجهاز
-     - حالة الإصلاح (معلقة أو مكتملة)
+2. **Classes (Classes)**:
+   - **RepairItem**: The base class that contains shared information for each repair
+     - Time required
+     - Cost
+     - Customer and device data
+     - Repair status (pending or completed)
    
-   - **Computer**: فئة متخصصة لإصلاح الحواسيب
-     - وقت الإصلاح: 3 ساعات
-     - التكلفة: 100 دولار
-     - عمليات خاصة: تثبيت النظام وتنظيف الأجزاء
+   - **Computer**: A specialized class for computer repairs
+     - Repair time: 3 hours
+     - Cost: 100 dollars
+     - Special operations: system installation and parts cleaning
    
-   - **Mobile**: فئة متخصصة لإصلاح الهواتف
-     - وقت الإصلاح: 1.5 ساعة
-     - التكلفة: 50 دولار
-     - عمليات خاصة: استبدال الشاشة والبطارية
+   - **Mobile**: A specialized class for phone repairs
+     - Repair time: 1.5 hours
+     - Cost: 50 dollars
+     - Special operations: screen and battery replacement
 
-3. **تنفيذ الإصلاح**:
-   - البرنامج ينفذ العمليات المناسبة حسب نوع الجهاز
-   - يعرض تفاصيل الإصلاح (الزبون، الجهاز، الوقت، التكلفة)
-   - يحدّث حالة الإصلاح إلى "مكتمل"
-   - يشكر العميل في النهاية
+3. **Repair Execution**:
+   - The program performs the appropriate operations based on device type
+   - Displays repair details (customer, device, time, cost)
+   - Updates repair status to "completed"
+   - Thanks the customer at the end
 
-### المفاهيم المستخدمة:
-- ✅ **الوراثة (Inheritance)**: الفئات الفرعية ترث من الفئة الأساسية
-- ✅ **التعدد الشكلي (Polymorphism)**: كل فئة لها عملياتها الخاصة
-- ✅ **البرمجة كائنية التوجه (OOP)**: استخدام الفئات والكائنات
+### Concepts Used:
+- ✅ **Inheritance**: Subclasses inherit from the base class
+- ✅ **Polymorphism**: Each class has its own operations
+- ✅ **Object-Oriented Programming (OOP)**: Using classes and objects
+
+---
+
+## Related Resources:
+📂 [Google Drive Folder](https://drive.google.com/drive/folders/1i8ZGkRK9-qPc7uJDawd5EqwAw9ZFnYsv?hl=ar)
